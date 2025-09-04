@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .nav-container {
+        background: linear-gradient(45deg, silver, gold, skyblue, violet, black);
+
+        padding: 30px;
+        margin: 20px;
+        border-radius: 10px;
+        color: rgb(9, 1, 1);
+        font-size: 20px;
+        background-size: 200% 200%;
+        place-self: center;
+        max-width: fit-content;
+        animation: motion 5s ease-in-out infinite, morph 5s ease infinite;
+    }
+
+    sliding-container {
+        background-color: rgb(0, 0, 0.5);
+        width: 100%;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: (0, 0, 0, 5);
+        overflow: hidden;
+    }
+
+    .image {
+        display: flex;
+        width: calc(250px*5);
+        animation: scroll 25s linear infinite;
+    }
+
+    .image img {
+        width: 250px;
+        height: 150px;
+        margin: 10px;
+        border-radius: 10px;
+        object-fit: 10px;
+        box-shadow: 0px;
+    }
+
+    @keyframes motion {
+        0% {
+            background-position: 0% 50%;
+        }
+
+        50% {
+            background-position: 100% 50%;
+        }
+
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+
+    @keyframes morph {
+        0% {
+            border-radius: 0% 50%;
+        }
+
+        50% {
+            border-radius: 100% 50%;
+        }
+
+        100% {
+            border-radius: 0% 50%;
+        }
+    }
+
+    @keyframes scroll {
+        0% {
+            transform: translate(0% 50%);
+        }
+
+        50% {
+            transform: translate(100% 50%);
+        }
+
+        100% {
+            transform: translate: (0% 50%);
+        }
+    }
+</style>
+
+</head>
+
+<body>
+    <div class="div-container">
+        <nav class="nav-container">
+            <a href="para1">1</a>
+            <a href="para2">2</a>
+            <a href="para3">3</a>
+            <a href="para4">4</a>
+            <a href="para5">5</a>
+            <a href="para6">6</a>
+            <div class="nav-container">
+                <p class="para-container-1">para1</p>
+                <p class="para-container-2">para2</p>
+                <p class="para-container-3">para3</p>
+                <p class="para-container-4">para4</p>
+                <p class="para-container-5">para5</p>
+                <p class="para-container-6">para6</p>
+            </div>
+            <div class="sliding-container" <marquee>
+                <img src="Colorful-Wallpaper.jpg" alt="image1">
+                <img src="Colorful-Wallpaper.jpg" alt="image2">
+                <img src="Colorful-Wallpaper.jpg" alt="image3">
+                <img src="Colorful-Wallpaper.jpg" alt="image4">
+                <img src="Colorful-Wallpaper.jpg" alt="image5">
+                <img src="Colorful-Wallpaper.jpg" alt="image6">
+                </marquee>
+            </div>
+</body>
+
+</html>
